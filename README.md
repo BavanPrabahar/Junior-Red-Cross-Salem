@@ -18,8 +18,24 @@ A bilingual (English / தமிழ்) website for the **Junior Red Cross (இ�
 | **Join Us** | Steps for students, schools and counsellors, a pledge card maker (downloads a PNG), an enquiry form and FAQ |
 
 Other features:
+- **🤗 Ask JRC** (on every page): question search powered by a Hugging Face model. See below.
 - Every page works in English and Tamil, in light and dark mode, and on phones.
 - After the first visit, the site works offline.
+
+## Ask JRC: AI search with Hugging Face
+
+The purple **Ask JRC** button on every page, and the search bar on the home page, answer questions in English or Tamil. Questions can be typed, or spoken with the 🎤 button.
+
+- **Answers come only from this website's checked content:** first aid guides, quiz facts, important days, FAQs, contacts and joining steps. Nothing is generated, so it cannot make up medical advice. Questions it cannot answer get a polite "not found".
+- **Keyword search** works straight away.
+- **AI search** (one tap) downloads the Hugging Face model [`Xenova/multilingual-e5-small`](https://huggingface.co/Xenova/multilingual-e5-small) once (about 118 MB) and runs it in the visitor's browser with [Transformers.js](https://huggingface.co/docs/transformers.js). It finds answers by meaning, not exact words, and works across English and Tamil (a Tamil question finds the right guide and shows the answer in Tamil). Questions are processed on the device and are not sent to any server. The 🎤 button uses the browser's own speech recognition.
+- The answers are pre-indexed in `assets/data/ask-index.json` (123 KB), so after the model download, search is ready in about 2 seconds.
+
+**After editing content** (config.js, data files or Tamil text), the shipped index is out of date. The site notices this and rebuilds the index on each visitor's device the first time (a minute or two). Then it is cached. To ship a fresh index instead:
+1. Serve the site locally and open it in Chrome.
+2. Click **Ask JRC → Turn on AI search** and wait until it says it is on.
+3. Open the browser console (F12) and run `copy(JRCAsk.exportIndex())`.
+4. Paste the result into `assets/data/ask-index.json`, then commit and push.
 
 ## Updating contacts, news and photos
 

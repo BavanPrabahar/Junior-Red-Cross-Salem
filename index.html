@@ -33,6 +33,7 @@
 <script src="assets/js/i18n-ta.js" defer></script>
 <script src="assets/js/data-days.js" defer></script>
 <script src="assets/js/app.js" defer></script>
+<script src="assets/js/ask.js" defer></script>
 <script src="assets/js/page-home.js" defer></script>
 </head>
 <body data-page="home">
@@ -122,6 +123,25 @@
         <span><strong data-i18n="home.q3">Practise the CPR rhythm</strong><span class="sub" data-i18n="home.q3s">Push hard, push fast — 100 to 120 a minute</span></span>
         <i data-icon="arrow-right" class="go"></i>
       </a>
+    </div>
+  </section>
+
+  <!-- ===== Ask JRC ===== -->
+  <section class="section-tight" id="ask">
+    <div class="container ask-home-wrap reveal">
+      <span class="hf-badge">🤗 <span data-i18n="ask.badge">AI search powered by Hugging Face</span></span>
+      <h2 style="margin-top:14px" data-i18n="ask.title">Ask JRC anything</h2>
+      <p class="lead" style="margin:0 auto 22px" data-i18n="ask.lead">First aid, joining JRC, important days, contacts — ask in English or தமிழ். Answers come from this website's checked content.</p>
+      <form class="ask-home" data-ask-form role="search">
+        <label class="search"><i data-icon="search"></i><span class="visually-hidden" data-i18n="ask.title">Ask JRC anything</span>
+          <input id="ask-home-input" type="search" placeholder="e.g. What should I do for a dog bite?" data-i18n-attr="placeholder:ask.ph" enterkeyhint="search"></label>
+        <button class="btn btn-primary btn-lg" type="submit"><i data-icon="sparkles"></i><span data-i18n="ask.btn">Ask</span></button>
+      </form>
+      <div class="chip-row">
+        <a class="chip" href="?ask=snake+bite+first+aid" data-i18n="ask.ex1">Snake bite first aid</a>
+        <a class="chip" href="?ask=How+can+my+school+start+JRC" data-i18n="ask.ex2">Start JRC in my school</a>
+        <a class="chip" href="?ask=When+is+World+Red+Cross+Day" data-i18n="ask.ex3">World Red Cross Day</a>
+      </div>
     </div>
   </section>
 

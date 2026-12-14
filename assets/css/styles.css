@@ -944,6 +944,58 @@ dialog.modal::backdrop { background: rgba(13, 14, 25, .55); backdrop-filter: blu
 .to-top { position: fixed; right: 18px; bottom: 18px; z-index: 90; width: 48px; height: 48px; border-radius: 999px; border: 0; background: var(--ink); color: var(--bg); display: grid; place-items: center; box-shadow: var(--shadow); opacity: 0; visibility: hidden; transform: translateY(10px); transition: all .25s; }
 .to-top.show { opacity: 1; visibility: visible; transform: none; }
 
+/* ---------- Ask JRC (Hugging Face smart search) ---------- */
+.ask-fab {
+  position: fixed; right: 18px; bottom: 18px; z-index: 95; display: inline-flex; align-items: center; gap: 8px;
+  min-height: 52px; padding: 0 20px 0 16px; border-radius: 999px; border: 0; color: #fff; font-weight: 800; font-size: 1rem;
+  background: linear-gradient(135deg, #2c5fd4, #7b3fe4); box-shadow: 0 12px 30px rgba(44, 95, 212, .35); transition: transform .2s var(--ease), box-shadow .2s;
+}
+.ask-fab:hover { transform: translateY(-3px); box-shadow: 0 16px 36px rgba(44, 95, 212, .45); }
+.ask-fab .icon { width: 22px; height: 22px; }
+.to-top { bottom: 84px; }
+@media (max-width: 480px) { .ask-fab { padding: 0 16px 0 14px; min-height: 48px; } .to-top { bottom: 78px; } }
+.ask-dialog { width: min(760px, calc(100% - 20px)); }
+.ask-dialog .modal-head h2 .icon { color: #6b4ce6; }
+.ask-form { display: flex; gap: 8px; align-items: center; }
+.ask-search { max-width: none; flex: 1; }
+.ask-search input { font-size: 1.05rem; min-height: 54px; }
+.ask-mic { width: 54px; height: 54px; flex-shrink: 0; }
+.ask-mic.is-on { background: var(--brand); color: #fff; border-color: var(--brand); animation: pulse-mic 1.2s infinite; }
+@keyframes pulse-mic { 50% { box-shadow: 0 0 0 8px color-mix(in srgb, var(--brand) 20%, transparent); } }
+.ask-lead { margin: 10px 0 12px; }
+.ask-status { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; padding: 12px 14px; border-radius: 16px; background: var(--surface-2); border: 1px solid var(--line); margin-bottom: 14px; }
+.ask-status .ask-size { flex-basis: 100%; }
+.ask-pill { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; font-size: .9rem; color: var(--muted); }
+.ask-pill .icon { width: 18px; height: 18px; }
+.ask-pill.on { color: var(--ok); }
+.ask-progress { flex: 1; display: grid; gap: 6px; font-weight: 600; font-size: .9rem; }
+.ask-examples { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 8px; }
+.ask-examples .chip { font-size: .86rem; min-height: 34px; }
+.ask-h { font-family: var(--font-body); font-size: .8rem; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 18px 0 8px; }
+:lang(ta) .ask-h { text-transform: none; letter-spacing: 0; font-size: .9rem; }
+.ask-card { padding: 16px 18px; border-radius: 18px; border: 1px solid var(--line); background: var(--surface); }
+.ask-card.big { border-color: color-mix(in srgb, var(--friend) 35%, var(--line)); background: linear-gradient(160deg, var(--friend-soft), var(--surface) 55%); }
+.ask-card-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 8px; }
+.ask-card h4 { margin: 0 0 6px; font-size: 1.08rem; }
+.ask-card p { margin: 0 0 10px; color: var(--ink-2); font-size: .95rem; }
+.ask-card .badge .icon { width: 14px; height: 14px; }
+.ask-card p .icon { display: inline-block; width: 16px; height: 16px; vertical-align: -3px; margin-right: 2px; }
+@media (max-width: 520px) { .ask-home { flex-direction: column; align-items: stretch; } .ask-dialog .modal-body { padding: 16px; } .ask-status { font-size: .9rem; } }
+.ask-steps { margin: 0 0 10px; padding-left: 1.3em; color: var(--ink-2); font-size: .95rem; display: grid; gap: 4px; }
+.ask-more { display: grid; gap: 10px; }
+.ask-urgent { align-items: center; flex-wrap: wrap; margin-bottom: 6px; }
+.ask-urgent p { flex: 1; }
+.ask-credit { margin: 18px 0 0; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.ask-credit .icon { width: 15px; height: 15px; }
+.ask-home { display: flex; gap: 10px; align-items: center; max-width: 760px; margin: 0 auto; }
+.ask-home .search { max-width: none; flex: 1; }
+.ask-home .search input { min-height: 58px; font-size: 1.05rem; box-shadow: var(--shadow-sm); }
+.ask-home-wrap { text-align: center; }
+.ask-home-wrap .chip-row { justify-content: center; margin-top: 14px; }
+.hf-badge { display: inline-flex; align-items: center; gap: 6px; padding: 4px 12px; border-radius: 999px; background: #fff6d6; color: #7a5600; font-weight: 700; font-size: .82rem; border: 1px solid #f3dc8c; }
+[data-theme="dark"] .hf-badge { background: #33290f; color: #ffd27a; border-color: #5c4a17; }
+@media print { .ask-fab { display: none !important; } }
+
 /* ---------- Reveal animation ---------- */
 .js .reveal { opacity: 0; transform: translateY(22px); transition: opacity .7s var(--ease), transform .7s var(--ease); }
 .js .reveal.is-visible { opacity: 1; transform: none; }
