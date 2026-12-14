@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bavanprabahar.github.io/Junior-Red-Cross-Salem/sitemap.xml

@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Learn & Play — JRC Salem</title>
+<meta name="description" content="Quizzes on the Red Cross, first aid, health and disaster safety, a handwashing timer, a blood group explorer and an emergency go-bag game for students.">
+<meta name="theme-color" content="#d7262f">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="canonical" href="https://bavanprabahar.github.io/Junior-Red-Cross-Salem/learn.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="JRC Salem">
+<meta property="og:title" content="Learn & Play — JRC Salem">
+<meta property="og:description" content="Quizzes on the Red Cross, first aid, health and disaster safety, a handwashing timer, a blood group explorer and an emergency go-bag game for students.">
+<meta property="og:url" content="https://bavanprabahar.github.io/Junior-Red-Cross-Salem/learn.html">
+<meta property="og:image" content="https://bavanprabahar.github.io/Junior-Red-Cross-Salem/assets/img/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Thambi+2:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="assets/css/styles.css">
+<script>
+(function(){var d=document.documentElement;d.classList.add("js");try{var t=localStorage.getItem("jrc-theme");if(!t){t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}d.setAttribute("data-theme",t);if(localStorage.getItem("jrc-lang")==="ta"){d.lang="ta";d.classList.add("i18n-pending");setTimeout(function(){d.classList.remove("i18n-pending")},1500)}}catch(e){d.setAttribute("data-theme","light")}})();
+</script>
+<script src="assets/js/config.js" defer></script>
+<script src="assets/js/icons.js" defer></script>
+<script src="assets/js/i18n-ta.js" defer></script>
+<script src="assets/js/data-quiz.js" defer></script>
+<script src="assets/js/app.js" defer></script>
+<script src="assets/js/page-learn.js" defer></script>
+</head>
+<body data-page="learn">
+<a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="JRC Salem — home">
+      <span class="emblem-tile"><svg viewBox="0 0 66 66" aria-hidden="true"><path d="M23 0h20v23h23v20H43v23H23V43H0V23h23z"/></svg></span>
+      <span class="brand-text"><strong>JRC Salem</strong><small data-i18n="brand.sub">Junior Red Cross · Salem District</small></span>
+    </a>
+    <nav class="main-nav" id="main-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+        <li><a href="about.html" data-i18n="nav.about">About JRC</a></li>
+        <li><a href="first-aid.html" data-i18n="nav.firstaid">First Aid</a></li>
+        <li><a href="learn.html" data-i18n="nav.learn" aria-current="page">Learn &amp; Play</a></li>
+        <li><a href="calendar.html" data-i18n="nav.days">Important Days</a></li>
+        <li><a href="join.html" data-i18n="nav.join">Join Us</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn lang-toggle" id="lang-toggle" type="button" aria-label="தமிழில் படிக்க"><span lang="ta"><span class="long">தமிழ்</span><span class="short">த</span></span></button>
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Dark mode"><i data-icon="moon"></i></button>
+      <button class="btn btn-sos" type="button" data-sos><i data-icon="phone"></i><span data-i18n="sos.btn">Emergency</span></button>
+      <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Menu"><i data-icon="menu"></i></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="container page-hero-inner">
+      <div>
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html" data-i18n="nav.home">Home</a><i data-icon="chevron-right"></i><span data-i18n="nav.learn">Learn &amp; Play</span></nav>
+        <h1 data-i18n="learn.h1">Learn &amp; play</h1>
+        <p class="lead" data-i18n="learn.lead">Quizzes, timers and games for Juniors — use them in class, at a JRC camp, or at home with your family.</p>
+        <div class="chip-row" style="margin-top:22px">
+          <a class="chip" href="#quiz"><i data-icon="help"></i><span data-i18n="play.p1">Quiz zone</span></a>
+          <a class="chip" href="#handwash"><i data-icon="soap"></i><span data-i18n="play.p3">Handwash timer</span></a>
+          <a class="chip" href="#blood"><i data-icon="droplet"></i><span data-i18n="play.p4">Blood group explorer</span></a>
+          <a class="chip" href="#gobag"><i data-icon="backpack"></i><span data-i18n="play.p5">Pack the emergency bag</span></a>
+        </div>
+      </div>
+      <div class="page-hero-icon ic-gold"><i data-icon="sparkles"></i></div>
+    </div>
+  </section>
+
+  <!-- Quiz -->
+  <section class="section" id="quiz">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-i18n="quiz.eyebrow">Quiz zone</span>
+        <h2 data-i18n="quiz.title">How much do you know?</h2>
+        <p class="lead" data-i18n="quiz.lead">Pick a topic. You get 10 questions with an explanation after each answer. Your best score is saved on this device.</p>
+      </div>
+      <div class="quiz reveal" id="quiz-box" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- Handwash -->
+  <section class="section section-warm section-line" id="handwash">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-i18n="hw.eyebrow">Handwash timer</span>
+        <h2 data-i18n="hw.title">Wash your hands the right way</h2>
+        <p class="lead" data-i18n="hw.lead">Follow the steps as the timer moves. Scrubbing every part of your hands takes about 40 seconds.</p>
+      </div>
+      <div class="card hw reveal">
+        <div class="ring">
+          <svg viewBox="0 0 220 220" aria-hidden="true"><circle class="bg" cx="110" cy="110" r="96"/><circle class="fg" id="hw-ring" cx="110" cy="110" r="96" stroke-dasharray="603.2" stroke-dashoffset="603.2"/></svg>
+          <div class="ring-center"><div><b id="hw-sec">40</b><small data-i18n="hw.seconds">seconds</small></div></div>
+        </div>
+        <div>
+          <p class="muted small" id="hw-stepno" style="margin:0 0 4px"></p>
+          <p class="hw-now" id="hw-now" aria-live="polite"></p>
+          <p class="muted" id="hw-tip" style="margin:0"></p>
+          <div class="hw-dots" id="hw-dots"></div>
+          <div class="btn-row">
+            <button class="btn btn-primary" type="button" id="hw-start"><i data-icon="play"></i><span data-i18n="hw.start">Start washing</span></button>
+            <button class="btn" type="button" id="hw-reset"><i data-icon="refresh"></i><span data-i18n="cpr.reset">Reset</span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Blood -->
+  <section class="section" id="blood">
+    <div class="container split top">
+      <div class="reveal">
+        <span class="eyebrow" data-i18n="bg.eyebrow">Blood group explorer</span>
+        <h2 data-i18n="bg.title">Who can give blood to whom?</h2>
+        <p class="lead" data-i18n="bg.lead">Choose a blood group to see whose red cells it can receive and who it can donate to.</p>
+        <div class="bg-picker" id="bg-picker" role="group" aria-label="Blood groups"></div>
+        <div class="bg-result" id="bg-result" aria-live="polite"></div>
+      </div>
+      <div class="reveal d1">
+        <div class="card" style="margin-bottom:16px">
+          <div class="card-icon ic-service"><i data-icon="droplet"></i></div>
+          <h3 data-i18n="bg.factsTitle">Blood donation facts</h3>
+          <ul class="ticks">
+            <li data-i18n="bg.f1">Healthy adults aged 18–65 who weigh at least 45 kg can donate blood in India.</li>
+            <li data-i18n="bg.f2">Men can donate every 3 months and women every 4 months.</li>
+            <li data-i18n="bg.f3">Blood cannot be made in a factory — it can only come from donors.</li>
+            <li data-i18n="bg.f4">One donation is separated into parts (red cells, plasma, platelets) that can help several patients.</li>
+            <li data-i18n="bg.f5">The rare “Bombay” blood group was discovered in Mumbai in 1952.</li>
+          </ul>
+        </div>
+        <div class="callout blue">
+          <i data-icon="info"></i>
+          <p data-i18n="bg.junior">Juniors are under 18, so they cannot donate yet — but they can spread awareness, motivate adults and help at blood donation camps organised with the district branch.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Go bag -->
+  <section class="section section-warm section-line" id="gobag">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-i18n="gb.eyebrow">Game</span>
+        <h2 data-i18n="gb.title">Pack the emergency bag</h2>
+        <p class="lead" data-i18n="gb.lead">A flood warning has come and your family has 10 minutes to leave. Tap the items you would pack, then check your bag.</p>
+      </div>
+      <div class="gobag-items" id="gb-items"></div>
+      <div class="gobag-bar">
+        <span><i data-icon="backpack"></i> <b id="gb-count">0</b> <span data-i18n="gb.packed">items packed</span></span>
+        <span class="btn-row">
+          <button class="btn btn-primary" type="button" id="gb-check"><i data-icon="check"></i><span data-i18n="gb.check">Check my bag</span></button>
+          <button class="btn" type="button" id="gb-reset"><i data-icon="refresh"></i><span data-i18n="gb.again">Play again</span></button>
+        </span>
+      </div>
+      <div id="gb-result" aria-live="polite"></div>
+    </div>
+  </section>
+</main>
+
+<dialog class="modal" id="sos-dialog" aria-labelledby="sos-title">
+  <div class="modal-head">
+    <h2 id="sos-title"><i data-icon="siren"></i><span data-i18n="sos.title">Emergency numbers</span></h2>
+    <button class="icon-btn" type="button" data-close aria-label="Close"><i data-icon="x"></i></button>
+  </div>
+  <div class="modal-body">
+    <p class="muted small" data-i18n="sos.lead">Tap a number to call. Stay calm, say what happened and give the exact place with a landmark.</p>
+    <div class="sos-grid" id="sos-list"></div>
+  </div>
+  <div class="modal-foot">
+    <a class="btn btn-primary" href="first-aid.html"><i data-icon="kit"></i><span data-i18n="sos.guide">Open the first aid guide</span></a>
+    <button class="btn" type="button" data-close data-i18n="common.close">Close</button>
+  </div>
+</dialog>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="index.html" aria-label="JRC Salem — home">
+        <span class="emblem-tile"><svg viewBox="0 0 66 66" aria-hidden="true"><path d="M23 0h20v23h23v20H43v23H23V43H0V23h23z"/></svg></span>
+        <span class="brand-text"><strong>JRC Salem</strong><small data-i18n="brand.sub">Junior Red Cross · Salem District</small></span>
+      </a>
+      <p data-i18n="footer.about">The students' wing of the Indian Red Cross Society in Salem's schools — learning first aid, caring for health and serving others.</p>
+      <p class="footer-motto">“I Serve”</p>
+      <div class="social-row" id="footer-social"></div>
+    </div>
+    <div>
+      <h3 data-i18n="footer.explore">Explore</h3>
+      <ul class="footer-links">
+        <li><a href="about.html" data-i18n="nav.about">About JRC</a></li>
+        <li><a href="first-aid.html" data-i18n="nav.firstaid">First Aid</a></li>
+        <li><a href="learn.html" data-i18n="nav.learn">Learn &amp; Play</a></li>
+        <li><a href="calendar.html" data-i18n="nav.days">Important Days</a></li>
+        <li><a href="join.html" data-i18n="nav.join">Join Us</a></li>
+        <li><a href="about.html#sources" data-i18n="footer.sources">Sources</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3 data-i18n="footer.help">Emergency</h3>
+      <ul class="footer-help" id="footer-helplines"></ul>
+    </div>
+    <div>
+      <h3 data-i18n="footer.contact">Contact</h3>
+      <div id="footer-contact"></div>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>© <span data-year></span> JRC Salem · <span data-i18n="footer.rights">Made for Junior Red Cross units in Salem district.</span></p>
+    <p data-i18n="footer.disclaimer">Information is compiled from public sources of the Indian Red Cross Society (Tamil Nadu Branch) and the Salem district administration. For official circulars, contact the IRCS Salem District Branch. First aid content is for learning and does not replace hands-on training.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "JRC Salem — Junior Red Cross",
+  "short_name": "JRC Salem",
+  "description": "Junior Red Cross, Salem district: first aid guide, CPR trainer, quizzes and important days — in English and Tamil.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#d7262f",
+  "lang": "en",
+  "icons": [
+    { "src": "assets/img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/img/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "assets/img/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
